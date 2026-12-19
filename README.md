@@ -24,7 +24,7 @@ I build reliable backend systems in Java and clean, practical web applications�
 
 ## Featured Projects
 
-- **[AgriSense AI](https://github.com/bijayadav4/AgriSense-AI)** — Machine learning-based soil-to-harvest decision framework designed to support data-driven agricultural planning.
+- **[AgriSense AI](https://github.com/bijayadav4/agrisense-ai)** — Machine learning-based soil-to-harvest decision framework designed to support data-driven agricultural planning.
 - **[Ledger-Expense-Tracker](https://github.com/bijayadav4/Ledger-Expense-Tracker)** — Lightweight vanilla JavaScript expense tracker with persistent client-side storage via `localStorage`.
 - **[Library-Management-System](https://github.com/bijayadav4/Library-Management-System)** — Java application built with PostgreSQL and JDBC following a clean layered architecture for maintainable data access and business logic.
 - **[vehicle-rental-system](https://github.com/bijayadav4/vehicle-rental-system)** — Console-based Java application for managing vehicle rentals, availability, and bookings.
@@ -42,6 +42,6 @@ I build reliable backend systems in Java and clean, practical web applications�
 
 ## Connect
 
-- **LinkedIn:** [linkedin.com/in/your-linkedin-username](https://www.linkedin.com/in/your-linkedin-username)
-- **Email:** [your.email@example.com](mailto:your.email@example.com)
+- **LinkedIn:** [linkedin.com/in/bijay-yadav](https://www.linkedin.com/in/bijay-yadav)
+- **Email:** [bijayy053@gmail.com](mailto:bijayy053@gmail.com)
 - **GitHub:** [github.com/bijayadav4](https://github.com/bijayadav4)
