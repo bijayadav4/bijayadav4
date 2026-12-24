@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/cover.png" width="100%" alt="Bijay Yadav — Java & Full-Stack Developer">
+  <img src="./assets/cover.svg" width="100%" alt="Bijay Yadav — Java & Full-Stack Developer">
 </p>
 
 <h1 align="center">Hi, I'm Bijay Yadav</h1>
