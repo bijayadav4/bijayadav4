@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="600" viewBox="0 0 1800 600" preserveAspectRatio="xMidYMid meet" fill="none">
+  <title>Bijay Yadav — Java and Full-Stack Developer</title>
+  <desc>A deep navy profile banner with warm gold and muted teal accents.</desc>
+  <defs>
+    <linearGradient id="background" x1="120" y1="30" x2="1650" y2="580" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08171C"/>
+      <stop offset=".58" stop-color="#0D2630"/>
+      <stop offset="1" stop-color="#14243B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="130" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9D19A"/>
+      <stop offset="1" stop-color="#BD8E55"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="1200" y1="110" x2="1660" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17323A"/>
+      <stop offset="1" stop-color="#142338"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" stroke="#C1D0C8" stroke-opacity=".045"/>
+    </pattern>
+  </defs>
+  <rect width="1800" height="600" rx="28" fill="url(#background)"/>
+  <rect width="1800" height="600" rx="28" fill="url(#grid)"/>
+  <circle cx="1060" cy="50" r="220" fill="#D5B875" fill-opacity=".035"/>
+  <circle cx="1710" cy="550" r="260" fill="#55A691" fill-opacity=".075"/>
+
+  <rect x="128" y="156" width="112" height="6" rx="3" fill="url(#accent)"/>
+  <text x="124" y="280" fill="#F5F2EA" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="126" font-weight="700" letter-spacing="-4">Bijay Yadav</text>
+  <text x="130" y="366" fill="#C6D7D4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="48" font-weight="500">Java &amp; Full-Stack Developer</text>
+
+  <path d="M1090 112V488" stroke="#B8C6C1" stroke-opacity=".16"/>
+  <rect x="1160" y="92" width="500" height="416" rx="30" fill="url(#panel)" stroke="#D3B578" stroke-opacity=".24"/>
+  <circle cx="1410" cy="300" r="139" stroke="#9CB9AE" stroke-opacity=".2"/>
+  <circle cx="1410" cy="300" r="104" stroke="#D3B578" stroke-opacity=".25"/>
+  <circle cx="1410" cy="300" r="70" fill="#0C2028" stroke="#BBA16D" stroke-opacity=".48"/>
+  <path d="M1383 275L1357 300L1383 325M1437 275L1463 300L1437 325M1420 268L1400 332" stroke="url(#accent)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M1410 161V126M1410 474V439M1271 300H1236M1584 300H1549" stroke="#7FA99E" stroke-opacity=".72" stroke-width="2"/>
+  <circle cx="1410" cy="126" r="8" fill="#DCC58E"/>
+  <circle cx="1410" cy="474" r="8" fill="#75B19D"/>
+  <circle cx="1236" cy="300" r="8" fill="#75B19D"/>
+  <circle cx="1584" cy="300" r="8" fill="#DCC58E"/>
+  <circle cx="1284" cy="174" r="5" fill="#C1D0C8" fill-opacity=".6"/>
+  <circle cx="1536" cy="426" r="5" fill="#C1D0C8" fill-opacity=".6"/>
+</svg>
