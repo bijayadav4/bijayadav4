@@ -1,78 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="700" viewBox="0 0 2400 700" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="600" viewBox="0 0 1800 600" preserveAspectRatio="xMidYMid meet" fill="none">
   <title>Bijay Yadav — Java and Full-Stack Developer</title>
-  <desc>A modern navy profile banner highlighting Java, Spring Boot, React, and database development.</desc>
+  <desc>A responsive navy banner featuring a clear name and role with minimal software-inspired artwork.</desc>
   <defs>
-    <linearGradient id="background" x1="120" y1="40" x2="2210" y2="690" gradientUnits="userSpaceOnUse">
+    <linearGradient id="background" x1="120" y1="30" x2="1650" y2="580" gradientUnits="userSpaceOnUse">
       <stop stop-color="#081426"/>
       <stop offset=".58" stop-color="#101D37"/>
       <stop offset="1" stop-color="#172442"/>
     </linearGradient>
-    <linearGradient id="accent" x1="135" y1="0" x2="1290" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="accent" x1="130" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
       <stop stop-color="#FFB184"/>
       <stop offset="1" stop-color="#FF795D"/>
     </linearGradient>
-    <linearGradient id="panel" x1="1540" y1="110" x2="2260" y2="590" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#142441"/>
-      <stop offset="1" stop-color="#101B31"/>
+    <linearGradient id="panel" x1="1200" y1="110" x2="1660" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#192B4A"/>
+      <stop offset="1" stop-color="#111D34"/>
     </linearGradient>
-    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M48 0H0V48" stroke="#A9B8D5" stroke-opacity=".055"/>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" stroke="#A9B8D5" stroke-opacity=".05"/>
     </pattern>
   </defs>
-  <rect width="2400" height="700" rx="28" fill="url(#background)"/>
-  <rect width="2400" height="700" rx="28" fill="url(#grid)"/>
-  <circle cx="1280" cy="58" r="220" fill="#F28C72" fill-opacity=".035"/>
-  <circle cx="2305" cy="625" r="300" fill="#738BC3" fill-opacity=".08"/>
+  <rect width="1800" height="600" rx="28" fill="url(#background)"/>
+  <rect width="1800" height="600" rx="28" fill="url(#grid)"/>
+  <circle cx="1060" cy="50" r="220" fill="#F28C72" fill-opacity=".035"/>
+  <circle cx="1710" cy="550" r="260" fill="#738BC3" fill-opacity=".08"/>
 
-  <rect x="128" y="130" width="12" height="12" rx="6" fill="#FF9B76"/>
-  <text x="164" y="143" fill="#AEBBD4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="5">JAVA  /  FULL-STACK DEVELOPMENT</text>
-  <text x="124" y="314" fill="#F7F8FC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="112" font-weight="700" letter-spacing="-4">Bijay Yadav</text>
-  <rect x="128" y="354" width="106" height="6" rx="3" fill="url(#accent)"/>
-  <text x="128" y="423" fill="#D9E2F3" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="37" font-weight="500">Java &amp; Full-Stack Developer</text>
-  <text x="128" y="477" fill="#AAB8D1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="23">Building practical applications from APIs to user interfaces.</text>
+  <rect x="128" y="156" width="112" height="6" rx="3" fill="url(#accent)"/>
+  <text x="124" y="280" fill="#F7F8FC" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="126" font-weight="700" letter-spacing="-4">Bijay Yadav</text>
+  <text x="130" y="366" fill="#D9E2F3" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="48" font-weight="500">Java &amp; Full-Stack Developer</text>
 
-  <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="1">
-    <rect x="128" y="532" width="150" height="48" rx="24" fill="#1B2B49" stroke="#52617D" stroke-opacity=".7"/>
-    <text x="203" y="563" fill="#E8EDF7" text-anchor="middle">JAVA</text>
-    <rect x="294" y="532" width="226" height="48" rx="24" fill="#1B2B49" stroke="#52617D" stroke-opacity=".7"/>
-    <text x="407" y="563" fill="#E8EDF7" text-anchor="middle">SPRING BOOT</text>
-    <rect x="536" y="532" width="150" height="48" rx="24" fill="#1B2B49" stroke="#52617D" stroke-opacity=".7"/>
-    <text x="611" y="563" fill="#E8EDF7" text-anchor="middle">REACT</text>
-    <rect x="702" y="532" width="150" height="48" rx="24" fill="#1B2B49" stroke="#52617D" stroke-opacity=".7"/>
-    <text x="777" y="563" fill="#E8EDF7" text-anchor="middle">SQL</text>
-  </g>
+  <path d="M1090 112V488" stroke="#A9B8D5" stroke-opacity=".18"/>
+  <rect x="1160" y="92" width="500" height="416" rx="30" fill="url(#panel)" stroke="#9AAACA" stroke-opacity=".24"/>
+  <circle cx="1410" cy="300" r="139" stroke="#8193B7" stroke-opacity=".2"/>
+  <circle cx="1410" cy="300" r="104" stroke="#8193B7" stroke-opacity=".24"/>
+  <circle cx="1410" cy="300" r="70" fill="#101B31" stroke="#667A9E" stroke-opacity=".58"/>
+  <path d="M1383 275L1357 300L1383 325M1437 275L1463 300L1437 325M1420 268L1400 332" stroke="url(#accent)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <path d="M1450 112V588" stroke="#A9B8D5" stroke-opacity=".18"/>
-  <rect x="1512" y="108" width="756" height="484" rx="28" fill="url(#panel)" stroke="#9AAACA" stroke-opacity=".22"/>
-  <text x="1560" y="164" fill="#9EADC7" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="4">BUILDING ACROSS THE STACK</text>
-  <path d="M1590 240V458" stroke="#53627D" stroke-width="2"/>
-  <path d="M1590 260H1640M1590 369H1640M1590 478H1640" stroke="#53627D" stroke-width="2"/>
-  <circle cx="1590" cy="260" r="6" fill="#FF9B76"/>
-  <circle cx="1590" cy="369" r="6" fill="#8BA8E8"/>
-  <circle cx="1590" cy="478" r="6" fill="#8BA8E8"/>
-
-  <g font-family="Inter, Segoe UI, Arial, sans-serif">
-    <rect x="1640" y="211" width="556" height="96" rx="18" fill="#1A2A47" stroke="#60718E" stroke-opacity=".55"/>
-    <rect x="1664" y="235" width="48" height="48" rx="14" fill="#3B2E3A"/>
-    <path d="M1681 247L1672 259L1681 271M1695 271L1704 247M1718 247L1727 259L1718 271" stroke="#FFAA82" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="1736" y="251" fill="#9EADC7" font-size="15" font-weight="600" letter-spacing="2">BACKEND</text>
-    <text x="1736" y="280" fill="#F0F3FA" font-size="23" font-weight="600">Java · Spring Boot</text>
-
-    <rect x="1640" y="320" width="556" height="96" rx="18" fill="#1A2A47" stroke="#60718E" stroke-opacity=".55"/>
-    <rect x="1664" y="344" width="48" height="48" rx="14" fill="#263B59"/>
-    <path d="M1688 354L1701 368L1688 382L1675 368L1688 354Z" stroke="#A8C2FF" stroke-width="3"/>
-    <text x="1736" y="360" fill="#9EADC7" font-size="15" font-weight="600" letter-spacing="2">FRONTEND</text>
-    <text x="1736" y="389" fill="#F0F3FA" font-size="23" font-weight="600">React · JavaScript</text>
-
-    <rect x="1640" y="429" width="556" height="96" rx="18" fill="#1A2A47" stroke="#60718E" stroke-opacity=".55"/>
-    <rect x="1664" y="453" width="48" height="48" rx="14" fill="#263B59"/>
-    <ellipse cx="1688" cy="465" rx="11" ry="5" stroke="#A8C2FF" stroke-width="2.5"/>
-    <path d="M1677 465V485C1677 488 1682 491 1688 491S1699 488 1699 485V465M1677 475C1677 478 1682 481 1688 481S1699 478 1699 475" stroke="#A8C2FF" stroke-width="2.5"/>
-    <text x="1736" y="469" fill="#9EADC7" font-size="15" font-weight="600" letter-spacing="2">DATA</text>
-    <text x="1736" y="498" fill="#F0F3FA" font-size="23" font-weight="600">PostgreSQL · MySQL</text>
-  </g>
-
-  <circle cx="2222" cy="148" r="5" fill="#FF9B76"/>
-  <circle cx="2244" cy="148" r="5" fill="#8BA8E8"/>
-  <circle cx="2266" cy="148" r="5" fill="#A9B8D5" fill-opacity=".5"/>
+  <path d="M1410 161V126M1410 474V439M1271 300H1236M1584 300H1549" stroke="#7386AA" stroke-opacity=".6" stroke-width="2"/>
+  <circle cx="1410" cy="126" r="8" fill="#FF9B76"/>
+  <circle cx="1410" cy="474" r="8" fill="#8BA8E8"/>
+  <circle cx="1236" cy="300" r="8" fill="#8BA8E8"/>
+  <circle cx="1584" cy="300" r="8" fill="#FF9B76"/>
+  <circle cx="1284" cy="174" r="5" fill="#A9B8D5" fill-opacity=".6"/>
+  <circle cx="1536" cy="426" r="5" fill="#A9B8D5" fill-opacity=".6"/>
 </svg>
