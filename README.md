@@ -1,47 +1,38 @@
-# Hi, I'm Bijay Yadav 👋
-
-**Final-Year CSE Student | Full-Stack & Java Developer**
-
-I build reliable backend systems in Java and clean, practical web applications—focused on structured architecture, relational databases, and real-world problem solving.
-
----
-
-## Tech Stack
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![JDBC](https://img.shields.io/badge/JDBC-007396?style=flat-square)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
----
-
-## Featured Projects
-
-- **[AgriSense AI](https://github.com/bijayadav4/agrisense-ai)** — Machine learning-based soil-to-harvest decision framework designed to support data-driven agricultural planning.
-- **[Ledger-Expense-Tracker](https://github.com/bijayadav4/Ledger-Expense-Tracker)** — Lightweight vanilla JavaScript expense tracker with persistent client-side storage via `localStorage`.
-- **[Library-Management-System](https://github.com/bijayadav4/Library-Management-System)** — Java application built with PostgreSQL and JDBC following a clean layered architecture for maintainable data access and business logic.
-- **[vehicle-rental-system](https://github.com/bijayadav4/vehicle-rental-system)** — Console-based Java application for managing vehicle rentals, availability, and bookings.
-
----
-
-## GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=bijayadav4&show_icons=true&theme=github_dark&hide_border=true" alt="Bijay Yadav's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bijayadav4&layout=compact&theme=github_dark&hide_border=true" alt="Bijay Yadav's Top Languages" height="165" />
+<p>
+  <img src="./assets/cover.png" width="100%" alt="Bijay Yadav — Java &amp; Full-Stack Developer">
 </p>
 
----
+I'm a final-year computer science student. I build REST APIs with **Java and Spring Boot**, design relational databases, and create web interfaces with React and vanilla JavaScript.
 
-## Connect
+[**Portfolio ↗**](https://bijayadav4.github.io/bijaya-portfolio/) &nbsp; · &nbsp; [**LinkedIn ↗**](https://www.linkedin.com/in/bijay-yadav/) &nbsp; · &nbsp; [**Email me ↗**](mailto:bijayy053@gmail.com)
 
-- **LinkedIn:** [linkedin.com/in/bijay-yadav](https://www.linkedin.com/in/bijay-yadav)
-- **Email:** [bijayy053@gmail.com](mailto:bijayy053@gmail.com)
-- **GitHub:** [github.com/bijayadav4](https://github.com/bijayadav4)
+## Selected projects
+
+<img align="left" src="./assets/rental.svg" width="48" alt="">
+
+**[Vehicle Rental System](https://github.com/bijayadav4/Vehicle-Rental-Management-System)** &nbsp; <code>Spring&nbsp;Boot</code>&nbsp;`MySQL`<br>
+Handles bookings, rental extensions, security deposits, and PDF invoices.
+
+<img align="left" src="./assets/agrisense.svg" width="48" alt="">
+
+**[AgriSense AI](https://github.com/bijayadav4/agrisense-ai)** &nbsp; `Python`&nbsp;`Flask`&nbsp;`React`<br>
+Helps farmers choose crops and plan irrigation using soil tests and local forecasts.
+
+<img align="left" src="./assets/library.svg" width="48" alt="">
+
+**[Library Management System](https://github.com/bijayadav4/Library-Management-System)** &nbsp; `Java`&nbsp;`JDBC`&nbsp;`PostgreSQL`<br>
+Librarians can see who's borrowed each book and calculate late fees on return.
+
+<img align="left" src="./assets/ledger.svg" width="48" alt="">
+
+**[Ledger](https://github.com/bijayadav4/Ledger-Expense-Tracker)** · [Live demo ↗](https://bijayadav4.github.io/Ledger-Expense-Tracker/) &nbsp; `JavaScript`&nbsp;`localStorage`<br>
+Shows your balance after each transaction and saves entries in your browser.
+
+[View all repositories ↗](https://github.com/bijayadav4?tab=repositories)
+
+## Tech stack
+
+**Backend** &nbsp; Java · Spring Boot · Python · Flask<br>
+**Frontend** &nbsp; JavaScript · React · HTML · CSS<br>
+**Data** &nbsp; PostgreSQL · MySQL · JDBC · JPA<br>
+**Tools** &nbsp; Git · Maven · Linux
