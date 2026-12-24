@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/cover.svg" width="100%" alt="Bijay Yadav — Java and Full-Stack Developer">
+  <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&amp;fit=crop&amp;crop=entropy&amp;w=2400&amp;h=750&amp;q=85" width="100%" alt="Laptop and workspace displaying source code">
 </p>
 
 <h1 align="center">Hi, I'm Bijay Yadav</h1>
