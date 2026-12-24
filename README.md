@@ -5,7 +5,7 @@
 <h1 align="center">Hi, I'm Bijay Yadav</h1>
 <p align="center">
   <strong>Java & Full-Stack Developer</strong><br>
-  I build practical web applications, REST APIs, and database-backed systems.
+  Focused on Java, Spring Boot, REST APIs, and full-stack development.
 </p>
 
 <p align="center">
